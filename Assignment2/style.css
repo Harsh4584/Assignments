@@ -1,0 +1,74 @@
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+.main {
+    min-height: 100vh;
+    background: rgb(191, 24, 233);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.login-box {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    width: 450px;
+}
+
+
+h2 {
+    text-align: center;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 5px;
+}
+
+
+p {
+    text-align: center;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+
+label {
+    font-weight: bold;
+    color: black;
+    margin-bottom: 5px;
+}
+
+
+.form-control {
+    padding: 9px;
+    border-radius: 7px;
+    margin-bottom: 14px;
+}
+
+
+button.btn {
+    background-color: #667eea;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+
+button.btn:hover {
+    background-color: black;
+    color: white;
+}
+
+.bottom{
+    margin-top: 7px;
+}
+
+
+
+
+
